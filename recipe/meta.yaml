@@ -1,4 +1,4 @@
-{% set version = "13.5.25" %}
+{% set version = "13.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-sbsa" %}  # [aarch64 and arm_variant_type == "sbsa"]
@@ -14,8 +14,8 @@
 
 {% set soname = version.split(".")[0] %}
 
-{% set sha256 = "4c03a0e737f474923823687c93b43a0727e424dcbc53eb44fb116995c87df713" %}  # [linux64]
-{% set sha256 = "78d7ce9b78d69196b85fd1bfae591d7c1537393242c3a39e616ca8dfade68a99" %}  # [aarch64 and arm_variant_type=="sbsa"]
+{% set sha256 = "72eab9a2c664fcd20229dee662c9f021a9c6a29ad2b2621e45bab0cadc337784" %}  # [linux64]
+{% set sha256 = "de69126e627a5b70d29d9864dd0b07a847c0850c2f72e24211ef66ecf3915bbc" %}  # [aarch64 and arm_variant_type=="sbsa"]
 #{% set sha256 = "4d90195b2a6b7d6a4b36583e8dead5f10fe702c4d76d5d1b78abc074bb2ec893" %}  # [aarch64 and arm_variant_type=="tegra"]
 
 package:
